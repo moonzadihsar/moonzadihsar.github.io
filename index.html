@@ -33,6 +33,85 @@ header{position:sticky;top:0;z-index:100;background:rgba(247,248,247,.96);border
 @media (max-width:620px) {
   .profile-grid { grid-template-columns:1fr; }
 }
+#publications .pub {
+    background: none;
+    border: 0;
+    border-radius: 0;
+    padding: 18px 0;
+}
+
+#publications .pub + .pub {
+    border-top: 1px solid var(--line);
+}
+
+#publications .pub p {
+    font-size: 15px;
+}
+
+#publications .pub h3 {
+    font-size: 18px;
+}
+
+#publications h3.group {
+    margin: 28px 0 0;
+    font-size: 20px;
+}
+
+.pub-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 18px;
+    margin-top: 8px;
+    color: #086c67;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.pub-links summary {
+    cursor: pointer;
+}
+
+.pub-links summary:hover,
+.pub-links a:hover,
+.pub-links button:hover {
+    text-decoration: underline;
+}
+
+.pub-links details[open] {
+    flex-basis: 100%;
+    min-width: 0;
+}
+
+.pub-links p,
+.pub-links pre {
+    font-weight: 400;
+    margin-top: 10px;
+    max-width: 76ch;
+}
+
+.pub-links pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    color: var(--ink);
+    background: white;
+    padding: 12px;
+}
+
+.pub-links button {
+    background: none;
+    border: 0;
+    color: inherit;
+    padding: 0;
+}
+
+@media (max-width: 600px) {
+    #publications .pub {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+}
+
+</style>
 </style>
 </head>
 <body>
